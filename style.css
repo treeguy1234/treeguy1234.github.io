@@ -22,7 +22,7 @@ body {
     padding-left: 4px;
 }
 
-.mainSplash {
+#mainSplash {
     height: 100vh;
     background: #eee;
 }
@@ -43,7 +43,7 @@ body {
     font-weight: 400;
 }
 
-.mainHeading {
+#mainHeading {
     font-size: 13vw;
     font-weight: 400;
     margin: 0;
@@ -51,7 +51,7 @@ body {
     text-align: left;
 }
 
-.secondayHeading {
+#secondayHeading {
     font-size: 3vw;
     font-weight: 400;
     margin: 0;
@@ -66,4 +66,8 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+footer p {
+    color: #7f7f7f;
 }
